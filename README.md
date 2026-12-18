@@ -14,7 +14,7 @@ A lender wants to spot customers who are likely to default before it happens, so
 
 [Default of Credit Card Clients](https://archive.ics.uci.edu/dataset/350/default+of+credit+card+clients) (UCI, I-Cheng Yeh, CC BY 4.0). 30,000 customers in Taiwan, April to September 2005. 6,636 of them (22%) defaulted.
 
-Each customer has a credit limit, six months of bills, payments and repayment status, plus age, sex, education and marital status. See [data/README.md](data/README.md) for how to download it.
+Each customer has a credit limit, six months of bills, payments and repayment status, plus age, sex, education and marital status. The CSV is included in [data/](data/).
 
 ---
 
@@ -71,4 +71,4 @@ Python · Pandas · scikit-learn · PyTorch · XGBoost · Matplotlib · Seaborn
 
 ## ▶️ Run it
 
-Download `UCI_Credit_Card.csv` (see [data/README.md](data/README.md)) into the `notebooks/` folder, then open `notebooks/Credit_Card_Default_Risk.ipynb`. It was last run with pandas 2.3, scikit-learn 1.9, PyTorch 2.16 and XGBoost 3.2.
+Open `notebooks/Credit_Card_Default_Risk.ipynb`. It reads the dataset from `data/UCI_Credit_Card.csv`. It was last run with pandas 2.3, scikit-learn 1.9, PyTorch 2.16 and XGBoost 3.2.
